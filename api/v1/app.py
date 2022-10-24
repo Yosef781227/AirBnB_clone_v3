@@ -10,6 +10,8 @@ from models import storage
 import os
 from werkzeug.exceptions import HTTPException
 
+import utils.transport
+import utils.session
 # Global Flask Application Variable: app
 app = Flask(__name__)
 swagger = Swagger(app)
